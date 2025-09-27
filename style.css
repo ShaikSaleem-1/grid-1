@@ -1,0 +1,52 @@
+body{
+    margin: 0px;
+}
+ .container{
+    display: grid;
+    width: 1000px;
+    height: 400px;
+    justify-self: center;
+    margin: 89px;
+    grid-template-columns: 200px 250px auto auto 190px 20px;
+    grid-template-rows: 150px 250px;
+    gap: 10px;
+} 
+
+.one{
+    background-color: #D4145A;
+}
+
+.two{
+    background-color: #00A99D;
+}
+
+.three{
+    background-color: #009245;
+}
+
+.four{
+    background-color: #29ABE2;
+    grid-row: 1/3;
+    grid-column: 4/5;
+}
+
+.five{
+    background-color: #0071BC;
+    grid-row: 1/3;
+    grid-column: 5/6 ;
+}
+
+.six{
+    background-color: #66CCFF;
+    grid-row: 1/3;
+    grid-column: 6/7;
+}
+
+.seven{
+    background-color: #F15A24;
+}
+
+.eight{
+    background-color: #F7936F;
+    grid-column: 2/4;
+} 
